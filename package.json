@@ -1,26 +1,49 @@
 {
-  "name": "grungewear",
-  "version": "0.1.0",
+  "name": "rewear",
+  "version": "1.0.0",
   "private": true,
+  "main": "expo-router/entry",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "jest",
+    "test:watch": "jest --watch"
   },
   "dependencies": {
-    "react": "^18",
-    "react-dom": "^18",
-    "next": "14.2.35"
+    "@react-native-async-storage/async-storage": "^3.1.1",
+    "expo": "~57.0.20",
+    "expo-constants": "^57.0.17",
+    "expo-file-system": "^57.0.6",
+    "expo-font": "^57.0.3",
+    "expo-image": "^57.0.4",
+    "expo-image-picker": "^57.0.16",
+    "expo-linking": "^57.0.9",
+    "expo-router": "^57.0.19",
+    "expo-sharing": "^57.0.18",
+    "expo-splash-screen": "^57.0.8",
+    "expo-status-bar": "~57.0.1",
+    "react": "19.2.3",
+    "react-dom": "^19.2.3",
+    "react-native": "0.86.3",
+    "react-native-gesture-handler": "^3.2.1",
+    "react-native-reanimated": "^4.6.0",
+    "react-native-safe-area-context": "^5.9.1",
+    "react-native-screens": "^4.27.0",
+    "react-native-web": "^0.21.2",
+    "react-native-worklets": "^0.12.1"
   },
   "devDependencies": {
-    "typescript": "^5",
-    "@types/node": "^20",
-    "@types/react": "^18",
-    "@types/react-dom": "^18",
-    "postcss": "^8",
-    "tailwindcss": "^3.4.1",
-    "eslint": "^8",
-    "eslint-config-next": "14.2.35"
+    "@react-native/jest-preset": "^0.86.3",
+    "@types/jest": "^30.0.0",
+    "@types/react": "~19.2.2",
+    "eslint": "^9.39.5",
+    "eslint-config-expo": "^57.0.2",
+    "jest": "^30.5.1",
+    "jest-expo": "^57.0.5",
+    "typescript": "~6.0.3"
   }
 }

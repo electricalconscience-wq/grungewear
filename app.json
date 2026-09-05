@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Rewear",
+    "slug": "rewear",
+    "scheme": "rewear",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Rewear uses your photo library so you can add a reference photo or a listing screenshot.",
+          "cameraPermission": "Rewear uses your camera so you can take a reference photo or photograph a listing."
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.rewear.mobile"
+    },
+    "android": {
+      "package": "app.rewear.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#2B2B27",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
